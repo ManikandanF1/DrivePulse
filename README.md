@@ -52,9 +52,9 @@ DrivePulse is a local, Windows-based toolkit for monitoring external storage. Li
 - [`smartctl`](https://www.smartmontools.org/) from smartmontools (SMART access and surface scans require an elevated terminal)
 - WSL Ubuntu with FastFileCheck (Scanning Tool, BLAKE3 hashing only)
 
-## Documentation
+## Technical Documentation
 
-📄 
+📄 **[View DrivePulse Technical Documentation (PDF)](Drivepulse.pdf)**
 
 Covers architecture, workflows, data handling, testing approach, and the technical challenge and response register for all three applications.
 
