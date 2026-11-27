@@ -54,7 +54,7 @@ DrivePulse is a local, Windows-based toolkit for monitoring external storage. Li
 
 ## Documentation
 
-📄 [Full Technical Documentation (PDF)](Three_Tools_Professional_Documentation.pdf)
+📄 
 
 Covers architecture, workflows, data handling, testing approach, and the technical challenge and response register for all three applications.
 
